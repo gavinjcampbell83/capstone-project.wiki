@@ -4,7 +4,7 @@ Authentication
 * Users should be able to log out to the system
 * User sessions are persisted to maintain login status
 
-Rides (FULL CRUD)(utilizing google maps).
+Cruz(s) (FULL CRUD)(utilizing google maps).
 * Users should be able to view all cruz(s)
 * Users should be able to create a cruz(s).
 * Users should be able to update their cruz(s).
