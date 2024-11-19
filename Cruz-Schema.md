@@ -1,2 +1,1 @@
-
-![capstone](https://github.com/user-attachments/assets/b6070e9a-b74e-40ca-ba2d-cf6f20e477b4)
+![capstone](https://github.com/user-attachments/assets/c99edb42-7c1b-4dba-b1cb-6eadca7d6186)
