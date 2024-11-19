@@ -20,15 +20,14 @@ Profile page (Partial CRUD)
 * Users should be able to edit their profile picture.
 * Users should be able to add/delete Photos to their profile page.
 * Users should be able to update their profile information.
-* 
 
 Followers(Partial CRUD)
-*Users should be able to follow other users.
-*Users should be able to unfollow other users.
+* Users should be able to follow other users.
+* Users should be able to unfollow other users.
 
 Favorites(Partial CRUD)
-*Users can favorite cruz(s).
-*Users can unfavorite cruz(s).
+* Users can favorite cruz(s).
+* Users can unfavorite cruz(s).
 
 
 
