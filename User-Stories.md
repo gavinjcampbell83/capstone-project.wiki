@@ -27,7 +27,7 @@
 * As a logged-in user, I want a clear "Log Out" button on the navigation bar.
 When clicked:
 * I am logged out and redirected to the homepage.
-## Cruz Management (CRUD using Google Maps)
+## Cruz Management (Full CRUD using Google Maps)
 ### View All Cruz(s)
 
 * As a user, I want to view all cruz(s) on a map.
@@ -52,7 +52,7 @@ When clicked:
 ### On the cruz detail page:
 * A delete button asks for confirmation.
 * After confirmation, the cruz is removed, and I am redirected to the homepage.
-## Reviews (CRUD)
+## Reviews (Full CRUD)
 ### View Reviews
 
 * As a user, I want to view reviews for a cruz on its detail page.
